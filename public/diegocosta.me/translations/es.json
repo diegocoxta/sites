@@ -16,6 +16,8 @@
   "components.collectiondetails.allphotos": "Todas las fotos",
   "components.unsplashstats.downloads": "Descargas",
   "components.unsplashstats.views": "Vistas",
+  "components.courses.title": "Cursos",
+  "components.courses.with": "con {name}",
   "components.shared.footer.caption": "© Fotografías de Diego Costa",
   "components.photoalt": "Fotografía de Diego Costa",
   "components.loadmore.label": "Cargar más",

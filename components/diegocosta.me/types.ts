@@ -62,3 +62,13 @@ export type UserStatistics = {
   downloads: number;
   views: number;
 };
+
+export type LocalizedText = string | Record<string, string>;
+
+export type Course = {
+  date: string;
+  title: LocalizedText;
+  instructor: string;
+  school: string;
+  url?: LocalizedText;
+};

@@ -2,12 +2,18 @@ import { MDXRemote } from 'next-mdx-remote/rsc';
 import Link from 'next/link';
 
 import type { ContentAttributes } from '~/lib/content';
+import type { Translator } from '~/lib/i18n';
 
+import type { Course } from '~/components/diegocosta.me/types';
+import Courses from '~/components/diegocosta.me/components/Courses';
 import UnsplashStats from '~/components/diegocosta.me/components/UnsplashStats';
 
 import styles from './styles.module.css';
 
-type MarkdownProps = Partial<ContentAttributes>;
+type MarkdownProps = Partial<ContentAttributes> & {
+  t: Translator;
+  courses?: Course[];
+};
 
 export default function Markdown(props: MarkdownProps) {
   return (
@@ -19,6 +25,7 @@ export default function Markdown(props: MarkdownProps) {
           source={props.content}
           components={{
             UnsplashStats: () => <UnsplashStats />,
+            Courses: () => <Courses t={props.t} courses={props.courses ?? []} />,
             a: (props) => {
               const isExternal = props.href?.startsWith('http');
 
