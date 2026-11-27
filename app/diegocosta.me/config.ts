@@ -31,7 +31,7 @@ const config: LocalConfigType = {
     username: domainEnv('UNSPLASH_USERNAME', domain),
     authorization: domainEnv('UNSPLASH_ACCESS_KEY', domain),
   },
-  reviewBacklog: Number(domainEnv('REVIEW_BACKLOG', domain, { required: false }) ?? 0),
+  reviewBacklog: Number(domainEnv('PHOTO_REVIEW_BACKLOG', domain, { required: false }) ?? 0),
   links: [
     {
       type: 'icon',
