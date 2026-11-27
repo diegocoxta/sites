@@ -61,6 +61,7 @@ export default async function CollectionPage({ params }: PageProps) {
       initialHasMore={firstPage.hasMore}
       loadMore={getCollectionPhotosPage.bind(null, id)}
       hrefBase={`/${locale}/p`}
+      reviewBacklog={config.reviewBacklog}
       leading={
         <Profile
           t={t}

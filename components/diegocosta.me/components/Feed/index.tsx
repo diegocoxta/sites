@@ -18,13 +18,14 @@ interface FeedProps {
   initialHasMore: boolean;
   loadMore: (page: number) => Promise<PhotoFeedPage>;
   hrefBase: string;
+  reviewBacklog: number;
   leading?: React.ReactNode;
   trailing?: React.ReactNode;
 }
 
 export default function Feed(props: FeedProps) {
   const t = useTranslator();
-  const { initialPhotos, initialHasMore, loadMore, hrefBase, leading, trailing } = props;
+  const { initialPhotos, initialHasMore, loadMore, hrefBase, reviewBacklog, leading, trailing } = props;
   const { photos, hasMore, loading, failed, sentinelRef, handleLoadMore } = useInfiniteScrollPhotos(
     initialPhotos,
     initialHasMore,
@@ -49,7 +50,14 @@ export default function Feed(props: FeedProps) {
       {hasMore ? (
         <LoadMore loading={loading} failed={failed} onLoadMore={handleLoadMore} sentinelRef={sentinelRef} />
       ) : (
-        <p className={styles.end}>{t('components.feed.end')}</p>
+        <p className={styles.end}>
+          {t('components.feed.end')}
+          {reviewBacklog > 0 && (
+            <span className={styles.backlog}>
+              {t('components.feed.backlog', { count: new Intl.NumberFormat(t.locale).format(reviewBacklog) })}
+            </span>
+          )}
+        </p>
       )}
       <BackToTop />
     </>

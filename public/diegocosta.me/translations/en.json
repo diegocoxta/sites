@@ -24,6 +24,7 @@
   "components.loadmore.loading": "Loading…",
   "components.loadmore.retry": "Couldn't load — try again",
   "components.feed.end": "that's all.",
+  "components.feed.backlog": "Not counting the {count} images still waiting to be reviewed 🥲",
   "components.backtotop.label": "Back to top",
   "components.filmroll.label": "More photos",
   "components.lightbox.previous": "Previous photo",

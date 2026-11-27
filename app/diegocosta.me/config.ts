@@ -8,6 +8,7 @@ type LocalConfigType = ConfigType & {
     username: string;
     authorization: string;
   };
+  reviewBacklog: number;
 };
 
 const domain = 'diegocosta.me';
@@ -30,6 +31,7 @@ const config: LocalConfigType = {
     username: domainEnv('UNSPLASH_USERNAME', domain),
     authorization: domainEnv('UNSPLASH_ACCESS_KEY', domain),
   },
+  reviewBacklog: Number(domainEnv('REVIEW_BACKLOG', domain, { required: false }) ?? 0),
   links: [
     {
       type: 'icon',

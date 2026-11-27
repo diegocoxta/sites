@@ -32,6 +32,7 @@ export default async function HomePage({ params }: HomePageProps) {
         initialHasMore={hasMore}
         loadMore={getPhotosPage}
         hrefBase={`/${t.locale}/p`}
+        reviewBacklog={config.reviewBacklog}
         leading={
           <Profile
             t={t}
