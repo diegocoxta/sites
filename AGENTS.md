@@ -101,7 +101,7 @@ happens inside the job, after the checks. Before merging, the job waits for ever
   and rendered via `components/shared/JsonLd`.
 - **Activity widgets (diegocoxta.com):** [`lib/services/`](lib/services) fetch
   Discogs, Letterboxd, Unsplash, Hardcover, GitHub, Last.fm, Setlist.fm, an RSS
-  feed, and Deezer (artist images) through [`lib/http.ts`](lib/http.ts), which
+  feed, a page's `og:image`, and Deezer (artist images) through [`lib/http.ts`](lib/http.ts), which
   adds a timeout + `revalidate` + logging and returns `null` on failure instead
   of throwing. Each widget in `components/diegocoxta.com/components/Widgets/` is
   wrapped in `WidgetBoundary` (error boundary + `Suspense` skeleton), so a

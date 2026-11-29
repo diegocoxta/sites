@@ -6,3 +6,4 @@ export { default as LastfmRecentActivity } from './Lastfm';
 export { default as GithubRecentActivity } from './Github';
 export { default as SetlistRecentActivity } from './Setlist';
 export { default as FeedListingRecentActivity } from './FeedListing';
+export { default as OgImageRecentActivity } from './OgImage';

@@ -183,6 +183,12 @@ const config: ConfigType = {
       icon: 'FaImages',
       href: 'https://gallerywall.diegocoxta.com',
       description: 'config.links.gallerywall.description',
+      recentActivity: {
+        widget: 'OgImageRecentActivity',
+        config: {
+          url: 'https://gallerywall.diegocoxta.com',
+        },
+      },
       section: 'config.sections.personalprojects.title',
     },
     {
