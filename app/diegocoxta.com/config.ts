@@ -128,6 +128,7 @@ const config: ConfigType = {
           authorization: domainEnv('HARDCOVER_TOKEN', domain, { required: false }),
         },
       },
+      hide: true,
     },
     {
       type: 'card',
