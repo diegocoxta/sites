@@ -12,13 +12,17 @@ import styles from './styles.module.css';
 
 export type CardLinksProps = ComponentWithTranslator<{
   cards: CardLinkType[];
+  title?: string;
 }>;
 
 const faIcon = (name?: string) => (name ? Fa6[name as keyof typeof Fa6] : undefined);
 
-export default function CardLinks({ t, cards }: CardLinksProps) {
+export default function CardLinks({ t, cards, title }: CardLinksProps) {
+  const CardTitle = title ? 'h3' : 'h2';
+
   return (
     <div className={styles.list}>
+      {title && <h2 className={styles.sectionTitle}>{t(title)}</h2>}
       {cards.map((card) => {
         const RecentActivityWidget = card.recentActivity
           ? Widgets[card.recentActivity.widget as keyof typeof Widgets]
@@ -33,7 +37,7 @@ export default function CardLinks({ t, cards }: CardLinksProps) {
             aria-labelledby={`${card.href}-title`}
           >
             <header className={styles.details}>
-              <h2 className={styles.title} id={`${card.href}-title`}>
+              <CardTitle className={styles.title} id={`${card.href}-title`}>
                 {Icon && <Icon className={styles.icon} aria-hidden />}
                 <Link
                   href={card.href}
@@ -43,7 +47,7 @@ export default function CardLinks({ t, cards }: CardLinksProps) {
                 >
                   {t(card.title)}
                 </Link>
-              </h2>
+              </CardTitle>
               <FiExternalLink className={styles.externalLinkIcon} aria-hidden />
             </header>
 

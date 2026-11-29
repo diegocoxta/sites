@@ -30,6 +30,8 @@
   "config.links.lastfm.recentactivity.title": "Monthly Top Artists",
   "config.links.setlist.description": "Tracking the concerts I survive.",
   "config.links.setlist.recentactivity.title": "Latest attended concerts",
+  "config.links.gallerywall.description": "Plan your gallery wall to scale before drilling any holes.",
+  "config.sections.personalprojects.title": "Personal Projects",
   "components.qrcode.hint": "Scan to view on your phone",
   "components.qrcode.alt": "QR code to open this page on your phone",
   "components.iconlinks.nav": "Social links",

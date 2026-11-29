@@ -30,6 +30,8 @@
   "config.links.lastfm.recentactivity.title": "Artistas Más Escuchados Mensualmente",
   "config.links.setlist.description": "Siguiendo los conciertos que sobrevivo.",
   "config.links.setlist.recentactivity.title": "Últimos conciertos asistidos",
+  "config.links.gallerywall.description": "Planifica tu pared de cuadros a escala antes de hacer cualquier agujero.",
+  "config.sections.personalprojects.title": "Proyectos Personales",
   "components.qrcode.hint": "Escanea para verlo en tu móvil",
   "components.qrcode.alt": "Código QR para abrir esta página en el móvil",
   "components.iconlinks.nav": "Redes sociales",

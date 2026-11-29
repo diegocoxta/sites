@@ -36,6 +36,7 @@ export type CardLinkType = ConfigLinkType & {
   type: 'card';
   icon: string;
   highlight?: boolean;
+  section?: string;
   recentActivity?: RecentActivityType;
 };
 

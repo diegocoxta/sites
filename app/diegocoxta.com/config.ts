@@ -199,6 +199,14 @@ const config: ConfigType = {
       },
       hide: true,
     },
+    {
+      type: 'card',
+      title: 'Gallery Wall',
+      icon: 'FaImages',
+      href: 'https://gallerywall.diegocoxta.com',
+      description: 'config.links.gallerywall.description',
+      section: 'config.sections.personalprojects.title',
+    },
   ],
 };
 

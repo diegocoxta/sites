@@ -4,6 +4,12 @@
   width: 100%;
 }
 
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
 .item {
   position: relative;
   margin-bottom: 16px;
