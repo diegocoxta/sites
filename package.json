@@ -24,7 +24,7 @@
     "cv": "cd public/diegocosta.com.br/pages/cv && npx md-to-pdf index.md --stylesheet pdf.css"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "gray-matter": "^4.0.3",
     "kbar": "^1.0.0",
     "next": "16.4.6",
@@ -37,7 +37,7 @@
     "reading-time": "^1.5.0",
     "rss": "^1.2.2",
     "sharp": "^0.35.5",
-    "sugar-high": "2.6.4"
+    "sugar-high": "2.7.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
@@ -48,8 +48,8 @@
     "eslint": "10.15.0",
     "eslint-config-next": "16.4.6",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "lint-staged": "^17.6.1",
+    "prettier": "^3.10.1",
     "schema-dts": "^2.1.0",
     "stylelint": "18.0.0",
     "stylelint-config-css-modules": "^4.6.0",
