@@ -104,7 +104,7 @@ const config: ConfigType = {
       type: 'card',
       title: 'config.links.discogs.title',
       icon: 'FaRecordVinyl',
-      href: 'https://discos.diegocoxta.com',
+      href: 'https://discos.diegocoxta.com/recentes',
       description: 'config.links.discogs.description',
       recentActivity: {
         widget: 'DiscogsRecentActivity',
