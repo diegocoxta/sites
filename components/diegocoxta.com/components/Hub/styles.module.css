@@ -17,8 +17,9 @@
   &::before {
     display: block;
     width: 100%;
-    min-height: 550px;
-    aspect-ratio: 580 / 550;
+
+    /* Not aspect-ratio + min-height: Safari transfers that min-height to a 580px min-width and the page scrolls sideways. */
+    padding-top: max(550px, calc(100% * 550 / 580));
     position: absolute;
     top: 0;
     left: 0;
