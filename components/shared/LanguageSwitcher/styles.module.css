@@ -1,8 +1,8 @@
+/* Each link pads out to a ~32x44 touch target; the negative margin keeps the visual footprint of the text. */
 .list {
-  margin: 0;
+  margin: -16.5px -8px;
   padding: 0;
   display: flex;
-  gap: 12px;
 
   li {
     list-style: none;
@@ -12,7 +12,10 @@
 }
 
 .link {
+  display: block;
+  padding: 16.5px 8px;
   font-size: 11px;
+  line-height: 1;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
