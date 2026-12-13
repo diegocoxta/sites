@@ -36,10 +36,14 @@
   "components.qrcode.alt": "QR code para abrir esta página no celular",
   "components.iconlinks.nav": "Redes sociais",
   "components.socialhandle.text": "Não encontrou aqui a rede social que procurava? Provavelmente estou nela como {handle}.",
+  "components.morelinks.title": "Quer ver mais?",
+  "components.morelinks.description": "Todos os meus links, redes sociais e projetos estão reunidos na página inicial.",
   "components.recentactivity.hardcover.pageprogress": "Página {current} de {total}",
   "components.recentactivity.lastfm.plays": "{count} reproduções",
   "components.shared.footer.caption": "<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener noreferrer\" target=\"_blank\" >CC-BY</a> {year} por {author}",
   "components.shared.footer.sourcecode": "Código Fonte",
+  "components.shared.languageswitcher.label": "Idioma",
+  "components.shared.themeswitcher.arialabel": "Trocar a cor do tema.",
   "components.recentactivity.lastfm.nowplaying": "Tocando agora",
   "components.shared.notfound.message": "Sinto muito, mas a página que você está buscando não foi encontrada.\nVolte para <a href=\"https://{domain}\">{domain}</a> e tente novamente."
 }

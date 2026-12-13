@@ -1,0 +1,31 @@
+.header {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+
+  /* While the Hub photo is edge to edge, the header sits on top of it instead of above it. */
+  &.overlay {
+    @media (width < 720px) {
+      position: absolute;
+      inset: 0 0 auto;
+      z-index: 3;
+
+      --main-title-color: #fff;
+
+      filter: drop-shadow(0 1px 2px rgb(0 0 0 / 60%));
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}

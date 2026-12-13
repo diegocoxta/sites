@@ -29,6 +29,7 @@ export default function CardLinks({ t, cards, title }: CardLinksProps) {
           : undefined;
         const Icon = faIcon(card.icon);
         const isExternalLink = card.href.startsWith('http');
+        const href = card.href.startsWith('/') ? `/${t.locale}${card.href === '/' ? '' : card.href}` : card.href;
 
         return (
           <section
@@ -40,7 +41,7 @@ export default function CardLinks({ t, cards, title }: CardLinksProps) {
               <CardTitle className={styles.title} id={`${card.href}-title`}>
                 {Icon && <Icon className={styles.icon} aria-hidden />}
                 <Link
-                  href={card.href}
+                  href={href}
                   className={styles.link}
                   target={isExternalLink ? '_blank' : undefined}
                   rel={isExternalLink ? 'me noopener' : undefined}
@@ -48,7 +49,7 @@ export default function CardLinks({ t, cards, title }: CardLinksProps) {
                   {t(card.title)}
                 </Link>
               </CardTitle>
-              <FiExternalLink className={styles.externalLinkIcon} aria-hidden />
+              {isExternalLink && <FiExternalLink className={styles.externalLinkIcon} aria-hidden />}
             </header>
 
             {card.description && <p className={styles.description}>{t(card.description)}</p>}

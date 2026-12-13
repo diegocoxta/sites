@@ -36,10 +36,14 @@
   "components.qrcode.alt": "QR code to open this page on your phone",
   "components.iconlinks.nav": "Social links",
   "components.socialhandle.text": "Didn't find the social network you were looking for? I'm probably on it as {handle}.",
+  "components.morelinks.title": "Want to see more?",
+  "components.morelinks.description": "All my links, social networks and projects are gathered on the home page.",
   "components.recentactivity.hardcover.pageprogress": "Page {current} of {total}",
   "components.recentactivity.lastfm.plays": "{count} plays",
   "components.shared.footer.caption": "<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener noreferrer\" target=\"_blank\" >CC-BY</a> {year} by {author}",
   "components.shared.footer.sourcecode": "Source Code",
+  "components.shared.languageswitcher.label": "Language",
+  "components.shared.themeswitcher.arialabel": "Switch the color theme.",
   "components.recentactivity.lastfm.nowplaying": "Now playing",
   "components.shared.notfound.message": "The page you are looking for was not found. \nPlease go back to <a href=\"https://{domain}\">{domain}</a> and try again."
 }

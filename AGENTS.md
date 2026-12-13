@@ -55,8 +55,8 @@ happens inside the job, after the checks. Before merging, the job waits for ever
   (`pt`/`en`/`es`, `en`/`pt`/`es`) and nest everything under `[locale]/`; diegocosta.com.br
   is single-locale with no `/<locale>` prefix. The Unsplash data is locale-independent,
   so the extra locales only add renders, not API requests.
-- **Content:** Markdown under `public/<domain>/` (`blog/`, `pages/`; only
-  diegocosta.com.br has any), read via [`lib/content.ts`](lib/content.ts)
+- **Content:** Markdown under `public/<domain>/` (`blog/` only on diegocosta.com.br;
+  `pages/` on every site, e.g. diegocoxta.com's `/uses`), read via [`lib/content.ts`](lib/content.ts)
   (`contentFor(config)`) with `gray-matter` (front matter) and `reading-time`.
   Localized files use an `index.<locale>.md` suffix (e.g. `index.en.md`),
   falling back to the default locale then to `index.md`. A single file can also hold
@@ -109,8 +109,9 @@ happens inside the job, after the checks. Before merging, the job waits for ever
   breaking the page (see `.env.example`).
 - **Dark mode:** `next-themes`, toggled by the shared
   [`components/shared/ThemeSwitcher`](components/shared/ThemeSwitcher) — imported directly by
-  diegocosta.com.br's layout. diegocosta.me and diegocoxta.com have no toggle: their
-  layouts pass `forcedTheme` (dark). Keep theme-toggle UI here rather than
+  diegocosta.com.br's layout and diegocoxta.com's `PageHeader` (home and Markdown
+  pages, with the language switcher; dark by default). diegocosta.me has no toggle:
+  its layout passes `forcedTheme` (dark). Keep theme-toggle UI here rather than
   duplicating it per domain.
 - **404s:** no root `app/not-found.tsx` (it would need the host, forcing every
   catch-all dynamic). Each domain has its own boundary: diegocosta.com.br uses
