@@ -1,13 +1,15 @@
+/* The background photo is 580x550: wider containers scale it (and the gradient/offset tuned to it) up to the full width. */
 .container {
   min-width: 345px;
-  max-width: 580px;
+  max-width: 720px;
   margin: 0 auto;
   box-sizing: border-box;
   background-position: top center;
   background-repeat: no-repeat;
+  background-size: max(100%, 580px) auto;
   position: relative;
 
-  @media (width >= 600px) {
+  @media (width >= 720px) {
     margin: 30px auto 0;
     border-radius: 20px;
   }
@@ -15,7 +17,8 @@
   &::before {
     display: block;
     width: 100%;
-    height: 550px;
+    min-height: 550px;
+    aspect-ratio: 580 / 550;
     position: absolute;
     top: 0;
     left: 0;
@@ -33,7 +36,7 @@
   justify-content: center;
   align-items: center;
   gap: 5px;
-  padding: 430px 16px 0;
+  padding: max(430px, calc(100% * 430 / 580)) 16px 0;
 
   > p {
     text-align: center;
