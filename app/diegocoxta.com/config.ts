@@ -92,13 +92,13 @@ const config: ConfigType = {
       icon: 'FaFloppyDisk',
       href: 'https://diegocosta.com.br',
       description: 'config.links.blog.description',
-      recentActivity: {
+      /* recentActivity: {
         widget: 'FeedListingRecentActivity',
         config: {
           title: 'config.links.blog.recentactivity.title',
           feed: 'https://diegocosta.com.br/blog/feed',
         },
-      },
+      }, */
     },
     {
       type: 'card',
@@ -186,20 +186,6 @@ const config: ConfigType = {
     },
     {
       type: 'card',
-      title: 'Gallery Wall',
-      icon: 'FaImages',
-      href: 'https://gallerywall.diegocoxta.com',
-      description: 'config.links.gallerywall.description',
-      recentActivity: {
-        widget: 'OgImageRecentActivity',
-        config: {
-          url: 'https://gallerywall.diegocoxta.com',
-        },
-      },
-      section: 'config.sections.personalprojects.title',
-    },
-    {
-      type: 'card',
       title: 'Github',
       icon: 'FaGithub',
       href: 'https://github.com/diegocoxta',
@@ -212,7 +198,19 @@ const config: ConfigType = {
           authorization: domainEnv('GITHUB_PERSONAL_ACCESS_TOKEN', domain, { required: false }),
         },
       },
-      section: 'config.sections.personalprojects.title',
+    },
+    {
+      type: 'card',
+      title: 'Gallery Wall',
+      icon: 'FaImages',
+      href: 'https://gallerywall.diegocoxta.com',
+      description: 'config.links.gallerywall.description',
+      recentActivity: {
+        widget: 'OgImageRecentActivity',
+        config: {
+          url: 'https://gallerywall.diegocoxta.com',
+        },
+      },
     },
     {
       type: 'card',
@@ -221,7 +219,6 @@ const config: ConfigType = {
       href: 'https://github.com/diegocoxta/sites',
       description: 'config.links.like_page.description',
       highlight: true,
-      section: 'config.sections.personalprojects.title',
     },
   ],
 };
