@@ -3,6 +3,19 @@ import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   // AGENTS.md is hand-maintained (CLAUDE.md symlinks to it); don't auto-generate.
   agentRules: false,
+  async redirects() {
+    const host = [{ type: 'host' as const, value: 'diegocosta.com.br' }];
+
+    return [
+      { source: '/uses', has: host, destination: 'https://diegocoxta.com/uses', permanent: true },
+      {
+        source: '/uses/:locale(pt|en|es)',
+        has: host,
+        destination: 'https://diegocoxta.com/:locale/uses',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     minimumCacheTTL: 2678400,
     remotePatterns: [
