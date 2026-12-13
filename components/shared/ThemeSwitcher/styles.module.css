@@ -32,3 +32,30 @@
   justify-content: center;
   align-items: center;
 }
+
+/* 16px icon padded to a 44x44 touch target; the negative margin keeps its visual footprint. */
+.minimal {
+  background: none;
+  border: 0;
+  padding: 14px;
+  margin: -14px;
+  display: flex;
+  color: var(--main-title-color);
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+
+  > span {
+    display: flex;
+  }
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    outline: none;
+  }
+
+  @media print {
+    display: none;
+  }
+}

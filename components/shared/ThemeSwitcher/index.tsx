@@ -5,7 +5,11 @@ import { useTheme } from 'next-themes';
 
 import _ThemeSwitcher from './ThemeSwitcher';
 
-export default function ThemeSwitcher() {
+type ThemeSwitcherProps = {
+  minimal?: boolean;
+};
+
+export default function ThemeSwitcher({ minimal }: ThemeSwitcherProps) {
   const [mounted, setMounted] = useState(false);
   const { setTheme, resolvedTheme } = useTheme();
   const isDarkMode = resolvedTheme === 'dark';
@@ -19,5 +23,11 @@ export default function ThemeSwitcher() {
     return <></>;
   }
 
-  return <_ThemeSwitcher isDarkMode={isDarkMode} onClick={() => setTheme(isDarkMode ? 'default' : 'dark')} />;
+  return (
+    <_ThemeSwitcher
+      minimal={minimal}
+      isDarkMode={isDarkMode}
+      onClick={() => setTheme(isDarkMode ? 'default' : 'dark')}
+    />
+  );
 }
