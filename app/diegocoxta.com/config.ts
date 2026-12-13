@@ -117,6 +117,13 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      title: 'config.links.uses.title',
+      icon: 'FaToolbox',
+      href: '/uses',
+      description: 'config.links.uses.description',
+    },
+    {
+      type: 'card',
       title: 'Hardcover',
       icon: 'FaBookBookmark',
       href: 'https://hardcover.app/@diegocoxta',

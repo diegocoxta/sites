@@ -19,6 +19,8 @@
   "config.links.blog.title": "Mi Página de Tecnología",
   "config.links.blog.description": "Actualizado menos frecuentemente que una base de código heredada.",
   "config.links.blog.recentactivity.title": "Últimos posts del blog",
+  "config.links.uses.title": "Herramientas que Uso",
+  "config.links.uses.description": "El hardware y el software que uso a diario.",
   "config.links.discogs.title": "Mi Colección de Vinilos",
   "config.links.discogs.description": "Los discos que actualmente tengo en mi estante.",
   "config.links.discogs.recentactivity.title": "Llegaron Recientemente",

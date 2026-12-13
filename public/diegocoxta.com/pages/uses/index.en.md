@@ -7,8 +7,6 @@ listed: false
 
 # Tools I Use
 
-> Also available in [Português](/uses) and [Español](/uses/es)
-
 Welcome to my `/uses` page that list all my tools, hardware, and software! As a tech enthusiast and professional, I'm constantly on the lookout for the best gear and apps to make my life easier and more productive. This page is my curated collection of the tools I use on a daily basis, sorted by category for easy browsing.
 
 **Last update**: August 2026
@@ -16,6 +14,7 @@ Welcome to my `/uses` page that list all my tools, hardware, and software! As a 
 ## Work
 
 ### 💻 Workstation
+![Mac mini M4 + UGREEN Dock](./ugreen-mac-mini-dock.png) ![Magic Keyboard](./magic-keyboard.png) ![Magic Mouse](./magic-mouse.png) ![Dell P2721Q](./dell-p2721q.png) ![Logitech C920S](./logitech-c920s.png) ![AirPods Pro 3](./airpods-pro-3.png) ![Edifier W820NB Plus](./edifier-w820nb-plus.png)
 
 - **Computer**: Mac Mini 2024 Apple M4, 16GB RAM, 256 GB SSD.
 - **Peripherals**: Magic Keyboard with Touch ID (USB-C) & Magic Mouse (USB-C).
@@ -35,6 +34,7 @@ Welcome to my `/uses` page that list all my tools, hardware, and software! As a 
 ## Personal
 
 ### 📱 Mobile
+![iPhone 17 Pro Max](./iphone-17-pro-max.png) ![Apple Watch Series 8](./apple-watch-series-8.png) ![iPad Air M2](./ipad-air-m2.png) ![Apple Pencil Pro](./apple-pencil-pro.png) ![Xteink X4](./xteink-x4.png) ![Innioasis Y1](./innioasis-y1.png)
 
 - **Phone**: Apple iPhone 17 Pro Max 512GB Silver.
 - **Watch**: Apple Watch Series 8 GPS 45mm Starlight Aluminum.
@@ -43,7 +43,7 @@ Welcome to my `/uses` page that list all my tools, hardware, and software! As a 
 - **MP3 Player**: Innioasis Y1 128GB Black with stock firmware and [my minimal theme](https://github.com/diegocoxta/innioasis-y1-minimal-theme).
 
 ### 📷 Photography
-![Canon Gear](./uses-photography-canon.png)
+![Canon EOS R50](./canon-eos-r50.png) ![Canon RF 28mm](./canon-rf-28mm.png) ![Canon RF 50mm](./canon-rf-50mm.png) ![Tamron 18-300mm](./tamron-18-300mm.png)
 
 - **Body**: Canon EOS R50.
 - **Lenses**:
@@ -52,7 +52,7 @@ Welcome to my `/uses` page that list all my tools, hardware, and software! As a 
   - Tamron 18-300mm f/3.5-6.3 Di III-A VC VXD (for landscape and travel photography).
 
 ### 🎸 Jam
-![Jam items](./uses-jam.png)
+![Audio-Technica AT-LP70XBT](./audio-technica-at-lp70xbt.png) ![Fender Rumble 15](./fender-rumble-15.png) ![Fender Mustang Micro](./fender-mustang-micro.png) ![Squier Precision Bass](./squier-precision-bass.png) ![Tagima TG-540](./tagima-tg-540.png)
 - **Turntable**: Audio-technica AT-LP70XBT Black/Bronze.
 - **Amp**: Fender Rumble 15 and Fender Mustang Micro.
 - **Bass**: Fender Squier Affinity Series Precision Bass PJ, color black.

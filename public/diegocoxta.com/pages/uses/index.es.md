@@ -6,8 +6,6 @@ listed: false
 
 # Herramientas que Uso
 
-> Also available in [Português](/uses) and [English](/uses/en)
-
 ¡Bienvenido a mi página `/uses`, que enumera todas mis herramientas, hardware y software! Como entusiasta y profesional de la tecnología, siempre estoy buscando los mejores equipos y aplicaciones para hacer mi vida más fácil y productiva. Esta página es mi colección seleccionada de las herramientas que uso a diario, organizada por categoría para facilitar la navegación.
 
 **Última actualización**: agosto de 2026
@@ -15,6 +13,7 @@ listed: false
 ## Trabajo
 
 ### 💻 Estación de trabajo
+![Mac mini M4 + UGREEN Dock](./ugreen-mac-mini-dock.png) ![Magic Keyboard](./magic-keyboard.png) ![Magic Mouse](./magic-mouse.png) ![Dell P2721Q](./dell-p2721q.png) ![Logitech C920S](./logitech-c920s.png) ![AirPods Pro 3](./airpods-pro-3.png) ![Edifier W820NB Plus](./edifier-w820nb-plus.png)
 
 - **Computadora**: Mac Mini 2024 Apple M4, 16GB de RAM, SSD de 256 GB.
 - **Periféricos**: Magic Keyboard con Touch ID (USB-C) y Magic Mouse (USB-C).
@@ -34,6 +33,7 @@ listed: false
 ## Personal
 
 ### 📱 Móvil
+![iPhone 17 Pro Max](./iphone-17-pro-max.png) ![Apple Watch Series 8](./apple-watch-series-8.png) ![iPad Air M2](./ipad-air-m2.png) ![Apple Pencil Pro](./apple-pencil-pro.png) ![Xteink X4](./xteink-x4.png) ![Innioasis Y1](./innioasis-y1.png)
 
 - **Teléfono**: Apple iPhone 17 Pro Max 512GB Silver.
 - **Reloj**: Apple Watch Series 8 GPS 45mm Starlight Aluminum.
@@ -42,7 +42,7 @@ listed: false
 - **Reproductor MP3**: Innioasis Y1 128GB Black con firmware de fábrica y [mi tema minimalista](https://github.com/diegocoxta/innioasis-y1-minimal-theme).
 
 ### 📷 Fotografía
-![Equipo Canon](./uses-photography-canon.png)
+![Canon EOS R50](./canon-eos-r50.png) ![Canon RF 28mm](./canon-rf-28mm.png) ![Canon RF 50mm](./canon-rf-50mm.png) ![Tamron 18-300mm](./tamron-18-300mm.png)
 
 - **Cuerpo**: Canon EOS R50.
 - **Lentes**:
@@ -51,7 +51,7 @@ listed: false
   - Tamron 18-300mm f/3.5-6.3 Di III-A VC VXD (para fotografía de paisaje y viajes).
 
 ### 🎸 Música
-![Elementos de música](./uses-jam.png)
+![Audio-Technica AT-LP70XBT](./audio-technica-at-lp70xbt.png) ![Fender Rumble 15](./fender-rumble-15.png) ![Fender Mustang Micro](./fender-mustang-micro.png) ![Squier Precision Bass](./squier-precision-bass.png) ![Tagima TG-540](./tagima-tg-540.png)
 - **Tocadiscos**: Audio-technica AT-LP70XBT Black/Bronze.
 - **Amplificador**: Fender Rumble 15 y Fender Mustang Micro.
 - **Bajo**: Fender Squier Affinity Series Precision Bass PJ, color negro.

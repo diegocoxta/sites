@@ -19,6 +19,8 @@
   "config.links.blog.title": "My Tech Page",
   "config.links.blog.description": "Updated less frequently than a legacy codebase.",
   "config.links.blog.recentactivity.title": "Latest blog posts",
+  "config.links.uses.title": "Tools I Use",
+  "config.links.uses.description": "The hardware and software I use every day.",
   "config.links.discogs.title": "My Vinyl Collection",
   "config.links.discogs.description": "The records currently on my shelf.",
   "config.links.discogs.recentactivity.title": "Recently Added",

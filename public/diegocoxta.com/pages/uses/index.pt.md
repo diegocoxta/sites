@@ -6,8 +6,6 @@ listed: false
 
 # Ferramentas que Uso
 
-> Also available in [English](/uses/en) and [Español](/uses/es)
-
 Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardware e software! Como entusiasta e profissional de tecnologia, estou sempre em busca dos melhores equipamentos e aplicativos para tornar minha vida mais fácil e produtiva. Esta página é a minha coleção selecionada das ferramentas que uso no dia a dia, organizada por categoria para facilitar a navegação.
 
 **Última atualização**: agosto de 2026
@@ -15,6 +13,7 @@ Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardw
 ## Trabalho
 
 ### 💻 Estação de trabalho
+![Mac mini M4 + UGREEN Dock](./ugreen-mac-mini-dock.png) ![Magic Keyboard](./magic-keyboard.png) ![Magic Mouse](./magic-mouse.png) ![Dell P2721Q](./dell-p2721q.png) ![Logitech C920S](./logitech-c920s.png) ![AirPods Pro 3](./airpods-pro-3.png) ![Edifier W820NB Plus](./edifier-w820nb-plus.png)
 
 - **Computador**: Mac Mini 2024 Apple M4, 16GB de RAM, SSD de 256 GB.
 - **Periféricos**: Magic Keyboard com Touch ID (USB-C) e Magic Mouse (USB-C).
@@ -34,6 +33,7 @@ Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardw
 ## Pessoal
 
 ### 📱 Mobile
+![iPhone 17 Pro Max](./iphone-17-pro-max.png) ![Apple Watch Series 8](./apple-watch-series-8.png) ![iPad Air M2](./ipad-air-m2.png) ![Apple Pencil Pro](./apple-pencil-pro.png) ![Xteink X4](./xteink-x4.png) ![Innioasis Y1](./innioasis-y1.png)
 
 - **Celular**: Apple iPhone 17 Pro Max 512GB Silver.
 - **Relógio**: Apple Watch Series 8 GPS 45mm Starlight Aluminum.
@@ -42,7 +42,7 @@ Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardw
 - **MP3 Player**: Innioasis Y1 128GB Black com firmware de fábrica e [meu tema minimalista](https://github.com/diegocoxta/innioasis-y1-minimal-theme).
 
 ### 📷 Fotografia
-![Equipamento Canon](./uses-photography-canon.png)
+![Canon EOS R50](./canon-eos-r50.png) ![Canon RF 28mm](./canon-rf-28mm.png) ![Canon RF 50mm](./canon-rf-50mm.png) ![Tamron 18-300mm](./tamron-18-300mm.png)
 
 - **Corpo**: Canon EOS R50.
 - **Lentes**:
@@ -51,7 +51,7 @@ Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardw
   - Tamron 18-300mm f/3.5-6.3 Di III-A VC VXD (para fotografia de paisagem e viagem).
 
 ### 🎸 Música
-![Itens de música](./uses-jam.png)
+![Audio-Technica AT-LP70XBT](./audio-technica-at-lp70xbt.png) ![Fender Rumble 15](./fender-rumble-15.png) ![Fender Mustang Micro](./fender-mustang-micro.png) ![Squier Precision Bass](./squier-precision-bass.png) ![Tagima TG-540](./tagima-tg-540.png)
 - **Toca-discos**: Audio-technica AT-LP70XBT Black/Bronze.
 - **Amplificador**: Fender Rumble 15 e Fender Mustang Micro.
 - **Baixo**: Fender Squier Affinity Series Precision Bass PJ, cor preta.
