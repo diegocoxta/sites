@@ -37,7 +37,6 @@
   "components.qrcode.hint": "Escanea para verlo en tu móvil",
   "components.qrcode.alt": "Código QR para abrir esta página en el móvil",
   "components.iconlinks.nav": "Redes sociales",
-  "components.socialhandle.text": "¿No encontraste aquí la red social que buscabas? Probablemente estoy en ella como {handle}.",
   "components.morelinks.title": "¿Quieres ver más?",
   "components.morelinks.description": "Todos mis enlaces, redes sociales y proyectos están reunidos en la página de inicio.",
   "components.recentactivity.hardcover.pageprogress": "Página {current} de {total}",

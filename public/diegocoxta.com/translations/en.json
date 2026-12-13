@@ -37,7 +37,6 @@
   "components.qrcode.hint": "Scan to view on your phone",
   "components.qrcode.alt": "QR code to open this page on your phone",
   "components.iconlinks.nav": "Social links",
-  "components.socialhandle.text": "Didn't find the social network you were looking for? I'm probably on it as {handle}.",
   "components.morelinks.title": "Want to see more?",
   "components.morelinks.description": "All my links, social networks and projects are gathered on the home page.",
   "components.recentactivity.hardcover.pageprogress": "Page {current} of {total}",
