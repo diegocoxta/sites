@@ -7,7 +7,7 @@ import type { ContentAttributes } from '~/lib/content';
 
 import Logo from '~/components/shared/Logo';
 
-import LanguageSwitcher from '~/components/diegocosta.me/components/LanguageSwitcher';
+import LanguageSwitcher from '~/components/shared/LanguageSwitcher';
 
 import styles from './styles.module.css';
 

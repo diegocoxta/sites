@@ -11,7 +11,7 @@ type LanguageSwitcherProps = ComponentWithTranslator<{
 
 export default function LanguageSwitcher({ t, locales, path }: LanguageSwitcherProps) {
   return (
-    <nav aria-label={t('components.languageswitcher.label')}>
+    <nav aria-label={t('components.shared.languageswitcher.label')}>
       <ul className={styles.list}>
         {locales.map((locale) => (
           <li key={locale}>
