@@ -60,7 +60,7 @@ const config: LocalConfigType = {
     },
     {
       type: 'icon',
-      section: 'top-links',
+      section: 'bottom-links',
       icon: 'FaMastodon',
       title: 'config.links.mastodon.title',
       href: 'https://mastodon.social/@diegocoxta',
@@ -209,7 +209,7 @@ const config: LocalConfigType = {
     },
     {
       type: 'card',
-      section: 'main-links',
+      section: 'top-links',
       title: 'Github',
       icon: 'FaGithub',
       href: 'https://github.com/diegocoxta',
