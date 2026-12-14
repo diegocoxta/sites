@@ -8,7 +8,7 @@ listed: false
 
 Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardware e software! Como entusiasta e profissional de tecnologia, estou sempre em busca dos melhores equipamentos e aplicativos para tornar minha vida mais fácil e produtiva. Esta página é a minha coleção selecionada das ferramentas que uso no dia a dia, organizada por categoria para facilitar a navegação.
 
-**Última atualização**: agosto de 2026
+**Última atualização**: dezembro de 2026
 
 ## Trabalho
 
@@ -49,6 +49,10 @@ Bem-vindo à minha página `/uses`, que lista todas as minhas ferramentas, hardw
   - Canon RF 28mm f/2.8mm STM (para fotografia de rua/uso diário por causa do tamanho pequeno).
   - Canon RF 50mm f/1.8mm STM (para retratos e fotografia em geral).
   - Tamron 18-300mm f/3.5-6.3 Di III-A VC VXD (para fotografia de paisagem e viagem).
+- **Lentes antigas**:
+  - <del>Canon RF-S 10-18mm f/4.5-6.3 IS STM</del> [vendida]
+  - <del>Canon RF-S 18-45mm f/4.5-6.3 IS STM (lente do kit)</del> [vendida]
+  - <del>Canon RF-S 55-210mm f/5-7.1 IS STM</del> [vendida]
 
 ### 🎸 Música
 ![Audio-Technica AT-LP70XBT](./audio-technica-at-lp70xbt.png) ![Fender Rumble 15](./fender-rumble-15.png) ![Fender Mustang Micro](./fender-mustang-micro.png) ![Squier Precision Bass](./squier-precision-bass.png) ![Tagima TG-540](./tagima-tg-540.png)
