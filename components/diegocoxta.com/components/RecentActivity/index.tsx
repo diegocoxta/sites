@@ -26,7 +26,7 @@ export default function RecentActivity(props: RecentActivityProps) {
 
   const style =
     layout === 'grid' && gridColumns
-      ? { display: 'grid', gridTemplateColumns: `repeat(${gridColumns}, 1fr)` }
+      ? { display: 'grid', gridTemplateColumns: `repeat(${gridColumns}, minmax(0, 1fr))` }
       : undefined;
 
   return (
