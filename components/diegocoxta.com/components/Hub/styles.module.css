@@ -4,6 +4,7 @@
   max-width: 720px;
   margin: 0 auto;
   box-sizing: border-box;
+  background-image: var(--hub-background);
   background-position: top center;
   background-repeat: no-repeat;
   background-size: max(100%, 580px) auto;
@@ -27,6 +28,25 @@
     background: linear-gradient(0deg, var(--main-background-color) 10%, rgb(255 255 255 / 0%) 60%);
     z-index: 1;
   }
+
+  /* Inner pages: only a strip of the same photo, so the content (taller than the photo) doesn't sit on top of it. */
+  &.compact {
+    --banner-height: 240px;
+
+    background-image: none;
+
+    @media (width >= 720px) {
+      --banner-height: 300px;
+    }
+
+    &::before {
+      padding-top: var(--banner-height);
+      border-radius: inherit;
+      background:
+        linear-gradient(0deg, var(--main-background-color) 5%, rgb(255 255 255 / 0%) 70%),
+        var(--hub-background) center 22% / cover no-repeat;
+    }
+  }
 }
 
 .content {
@@ -38,6 +58,10 @@
   align-items: center;
   gap: 5px;
   padding: max(430px, calc(100% * 430 / 580)) 16px 0;
+
+  .compact & {
+    padding-top: calc(var(--banner-height) - 64px);
+  }
 
   > p {
     text-align: center;
