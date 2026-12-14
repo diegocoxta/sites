@@ -1,11 +1,21 @@
 import { repository } from '~/package.json';
-import type { ConfigType } from '~/lib/config';
+import type { CardLinkType, ConfigType, IconLinkType } from '~/lib/config';
 
 import { domainEnv, themeColor } from '~/lib/domain';
 
+export type LinkSectionType = 'top-links' | 'main-links' | 'bottom-links';
+
+export type HubLinkType = (IconLinkType | CardLinkType) & {
+  section: LinkSectionType;
+};
+
+type LocalConfigType = Omit<ConfigType, 'links'> & {
+  links: HubLinkType[];
+};
+
 const domain = 'diegocoxta.com';
 
-const config: ConfigType = {
+const config: LocalConfigType = {
   author: 'Diego Costa',
   repository: repository.url,
   theme: {
@@ -22,48 +32,56 @@ const config: ConfigType = {
   links: [
     {
       type: 'icon',
+      section: 'top-links',
       icon: 'FaInstagram',
       title: 'config.links.instagram.title',
       href: 'https://instagram.com/diegocoxta',
     },
     {
       type: 'icon',
+      section: 'top-links',
       title: 'config.links.unsplash.title',
       icon: 'FaUnsplash',
       href: 'https://unsplash.com/diegocoxta',
     },
     {
       type: 'icon',
+      section: 'top-links',
       icon: 'FaTiktok',
       title: 'config.links.tiktok.title',
       href: 'https://tiktok.com/@diegocoxta',
     },
     {
       type: 'icon',
+      section: 'top-links',
       icon: 'FaYoutube',
       title: 'config.links.youtube.title',
       href: 'https://youtube.com/@diegocoxta',
     },
     {
       type: 'icon',
+      section: 'bottom-links',
       icon: 'FaMastodon',
       title: 'config.links.mastodon.title',
       href: 'https://mastodon.social/@diegocoxta',
     },
     {
       type: 'icon',
+      section: 'bottom-links',
       icon: 'FaBluesky',
       title: 'config.links.bluesky.title',
       href: 'https://bsky.app/profile/diegocoxta.com',
     },
     {
       type: 'icon',
+      section: 'bottom-links',
       icon: 'FaThreads',
       title: 'config.links.threads.title',
       href: 'https://threads.com/@diegocoxta',
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'config.links.shop.title',
       icon: 'FaCartShopping',
       href: 'https://lista.mercadolivre.com.br/_CustId_126689975?',
@@ -73,6 +91,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'config.links.photography.title',
       icon: 'FaCamera',
       href: 'https://diegocosta.me',
@@ -88,6 +107,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'config.links.blog.title',
       icon: 'FaFloppyDisk',
       href: 'https://diegocosta.com.br',
@@ -102,6 +122,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'config.links.discogs.title',
       icon: 'FaRecordVinyl',
       href: 'https://discos.diegocoxta.com/recentes',
@@ -118,6 +139,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'config.links.uses.title',
       icon: 'FaToolbox',
       href: '/uses',
@@ -125,6 +147,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'bottom-links',
       title: 'Hardcover',
       icon: 'FaBookBookmark',
       href: 'https://hardcover.app/@diegocoxta',
@@ -136,10 +159,10 @@ const config: ConfigType = {
           authorization: domainEnv('HARDCOVER_TOKEN', domain, { required: false }),
         },
       },
-      hide: true,
     },
     {
       type: 'card',
+      section: 'bottom-links',
       title: 'Last.fm',
       icon: 'FaLastfm',
       href: 'https://www.last.fm/user/diego_coxta',
@@ -152,10 +175,10 @@ const config: ConfigType = {
           authorization: domainEnv('LASTFM_API_KEY', domain, { required: false }),
         },
       },
-      hide: true,
     },
     {
       type: 'card',
+      section: 'bottom-links',
       title: 'Setlist.fm',
       icon: 'FaTicket',
       href: 'https://www.setlist.fm/user/diegocoxta',
@@ -168,10 +191,10 @@ const config: ConfigType = {
           authorization: domainEnv('SETLIST_API_KEY', domain, { required: false }),
         },
       },
-      hide: true,
     },
     {
       type: 'card',
+      section: 'bottom-links',
       title: 'Letterboxd',
       icon: 'FaLetterboxd',
       href: 'https://letterboxd.com/diegocoxta/',
@@ -183,10 +206,10 @@ const config: ConfigType = {
           username: domainEnv('LETTERBOXD_USERNAME', domain, { required: false }),
         },
       },
-      hide: true,
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'Github',
       icon: 'FaGithub',
       href: 'https://github.com/diegocoxta',
@@ -202,6 +225,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'Gallery Wall',
       icon: 'FaImages',
       href: 'https://gallerywall.diegocoxta.com',
@@ -215,6 +239,7 @@ const config: ConfigType = {
     },
     {
       type: 'card',
+      section: 'main-links',
       title: 'config.links.like_page.title',
       icon: 'FaHeart',
       href: 'https://github.com/diegocoxta/sites',
@@ -223,5 +248,9 @@ const config: ConfigType = {
     },
   ],
 };
+
+export function linksFor(section: LinkSectionType): HubLinkType[] {
+  return config.links.filter((link) => !link.hide && link.section === section);
+}
 
 export default config;

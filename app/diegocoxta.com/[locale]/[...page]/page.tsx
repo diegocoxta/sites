@@ -4,13 +4,12 @@ import { notFound } from 'next/navigation';
 import { contentFor } from '~/lib/content';
 import { localizedAlternates } from '~/lib/i18n';
 import { getTranslations } from '~/lib/i18n/messages';
-import type { IconLinkType } from '~/lib/config';
 
 import Logo from '~/components/shared/Logo';
 import { Hub, IconLinks, Markdown, MoreLinks, PageHeader } from '~/components/diegocoxta.com';
 import Footer from '~/components/shared/Footer';
 
-import config from '~/app/diegocoxta.com/config';
+import config, { linksFor } from '~/app/diegocoxta.com/config';
 
 const content = contentFor(config);
 
@@ -47,7 +46,6 @@ export default async function MarkdownPage({ params }: PageProps) {
   }
 
   const t = getTranslations(config, locale);
-  const icons = config.links?.filter((link): link is IconLinkType => link.type === 'icon' && !link.hide) ?? [];
 
   return (
     <>
@@ -55,7 +53,7 @@ export default async function MarkdownPage({ params }: PageProps) {
       <Hub background={config.avatar} compact>
         <Logo name={config.title} size={32} />
         <p>{t(config.description)}</p>
-        <IconLinks t={t} icons={icons} />
+        <IconLinks t={t} icons={linksFor('top-links')} />
         <Markdown content={doc.content} />
         <MoreLinks t={t} />
       </Hub>

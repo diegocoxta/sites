@@ -3,7 +3,7 @@ import * as Fa6 from 'react-icons/fa6';
 import { FiExternalLink } from 'react-icons/fi';
 
 import type { ComponentWithTranslator } from '~/lib/i18n';
-import type { CardLinkType } from '~/lib/config';
+import type { CardLinkType, IconLinkType } from '~/lib/config';
 
 import * as Widgets from '~/components/diegocoxta.com/components/Widgets';
 import WidgetBoundary from '~/components/diegocoxta.com/components/WidgetBoundary';
@@ -11,18 +11,14 @@ import WidgetBoundary from '~/components/diegocoxta.com/components/WidgetBoundar
 import styles from './styles.module.css';
 
 export type CardLinksProps = ComponentWithTranslator<{
-  cards: CardLinkType[];
-  title?: string;
+  cards: Array<IconLinkType | CardLinkType>;
 }>;
 
 const faIcon = (name?: string) => (name ? Fa6[name as keyof typeof Fa6] : undefined);
 
-export default function CardLinks({ t, cards, title }: CardLinksProps) {
-  const CardTitle = title ? 'h3' : 'h2';
-
+export default function CardLinks({ t, cards }: CardLinksProps) {
   return (
     <div className={styles.list}>
-      {title && <h2 className={styles.sectionTitle}>{t(title)}</h2>}
       {cards.map((card) => {
         const RecentActivityWidget = card.recentActivity
           ? Widgets[card.recentActivity.widget as keyof typeof Widgets]
@@ -33,12 +29,12 @@ export default function CardLinks({ t, cards, title }: CardLinksProps) {
 
         return (
           <section
-            className={`${styles.item} ${card.highlight ? styles.highlight : ''}`}
+            className={`${styles.item} ${card.type === 'card' && card.highlight ? styles.highlight : ''}`}
             key={card.href}
             aria-labelledby={`${card.href}-title`}
           >
             <header className={styles.details}>
-              <CardTitle className={styles.title} id={`${card.href}-title`}>
+              <h2 className={styles.title} id={`${card.href}-title`}>
                 {Icon && <Icon className={styles.icon} aria-hidden />}
                 <Link
                   href={href}
@@ -48,7 +44,7 @@ export default function CardLinks({ t, cards, title }: CardLinksProps) {
                 >
                   {t(card.title)}
                 </Link>
-              </CardTitle>
+              </h2>
               {isExternalLink && <FiExternalLink className={styles.externalLinkIcon} aria-hidden />}
             </header>
 

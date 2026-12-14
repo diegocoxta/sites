@@ -1,17 +1,21 @@
 import * as Fa6 from 'react-icons/fa6';
 
 import type { ComponentWithTranslator } from '~/lib/i18n';
-import type { IconLinkType } from '~/lib/config';
+import type { CardLinkType, IconLinkType } from '~/lib/config';
 
 import styles from './styles.module.css';
 
 export type IconLinksProps = ComponentWithTranslator<{
-  icons: IconLinkType[];
+  icons: Array<IconLinkType | CardLinkType>;
 }>;
 
 const faIcon = (name?: string) => (name ? Fa6[name as keyof typeof Fa6] : undefined);
 
 export default function IconLinks({ t, icons }: IconLinksProps) {
+  if (!icons.length) {
+    return null;
+  }
+
   return (
     <nav aria-label={t('components.iconlinks.nav')}>
       <ul className={styles.list}>
