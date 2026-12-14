@@ -4,8 +4,10 @@ import { notFound } from 'next/navigation';
 import { contentFor } from '~/lib/content';
 import { localizedAlternates } from '~/lib/i18n';
 import { getTranslations } from '~/lib/i18n/messages';
+import type { IconLinkType } from '~/lib/config';
 
-import { Markdown, MoreLinks, PageHeader } from '~/components/diegocoxta.com';
+import Logo from '~/components/shared/Logo';
+import { Hub, IconLinks, Markdown, MoreLinks, PageHeader } from '~/components/diegocoxta.com';
 import Footer from '~/components/shared/Footer';
 
 import config from '~/app/diegocoxta.com/config';
@@ -45,12 +47,18 @@ export default async function MarkdownPage({ params }: PageProps) {
   }
 
   const t = getTranslations(config, locale);
+  const icons = config.links?.filter((link): link is IconLinkType => link.type === 'icon' && !link.hide) ?? [];
 
   return (
     <>
-      <PageHeader t={t} name={config.title} locales={config.locales} path={`/${page[0]}`} />
-      <Markdown content={doc.content} />
-      <MoreLinks t={t} />
+      <PageHeader t={t} locales={config.locales} path={`/${page[0]}`} overlay />
+      <Hub background={config.avatar} compact>
+        <Logo name={config.title} size={32} />
+        <p>{t(config.description)}</p>
+        <IconLinks t={t} icons={icons} />
+        <Markdown content={doc.content} />
+        <MoreLinks t={t} />
+      </Hub>
       <Footer t={t} name={config.author} sourceCode={config.repository} />
     </>
   );

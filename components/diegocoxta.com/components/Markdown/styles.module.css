@@ -1,10 +1,16 @@
 .markdown {
   box-sizing: border-box;
   width: 100%;
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 30px 16px;
+  margin: 0 0 16px;
+  padding: 24px 16px;
+  background-color: var(--main-box-color);
+  border-radius: 10px;
   font-size: 17px;
+
+  @media (width >= 720px) {
+    padding: 32px;
+  }
+
   line-height: 1.6;
 
   :is(h1, h2, h3, h4) {
@@ -15,8 +21,6 @@
   h1 {
     margin-top: 0;
     font-size: 36px;
-    border-bottom: 2px solid var(--main-accent-color);
-    padding-bottom: 10px;
   }
 
   h2 {
