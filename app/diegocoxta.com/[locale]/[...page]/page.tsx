@@ -56,6 +56,7 @@ export default async function MarkdownPage({ params }: PageProps) {
         <IconLinks t={t} icons={linksFor('top-links')} />
         <Markdown content={doc.content} />
         <MoreLinks t={t} />
+        <IconLinks t={t} icons={linksFor('bottom-links')} />
       </Hub>
       <Footer t={t} name={config.author} sourceCode={config.repository} />
     </>
