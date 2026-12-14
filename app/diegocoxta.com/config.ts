@@ -112,6 +112,7 @@ const config: ConfigType = {
           title: 'config.links.discogs.recentactivity.title',
           username: domainEnv('DISCOGS_USERNAME', domain, { required: false }),
           authorization: domainEnv('DISCOGS_TOKEN', domain, { required: false }),
+          limit: '3',
         },
       },
     },
