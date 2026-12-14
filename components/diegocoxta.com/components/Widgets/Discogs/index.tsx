@@ -14,7 +14,7 @@ export default async function DiscogsWidget({ t, config }: RecentActivityWidgetP
   const data = await getUserCollection({
     username: config.username,
     authorization: config.authorization,
-    per_page: 2,
+    per_page: Number(config.limit) || 2,
   });
 
   const releases = data?.releases ?? [];
@@ -24,7 +24,7 @@ export default async function DiscogsWidget({ t, config }: RecentActivityWidgetP
   }
 
   return (
-    <RecentActivity title={config.title && t(config.title)} layout="grid" gridColumns={2}>
+    <RecentActivity title={config.title && t(config.title)} layout="grid" gridColumns={releases.length}>
       {releases.map((release) => (
         <RecentActivity.Item key={release.id}>
           {release.basic_information.cover_image && (
